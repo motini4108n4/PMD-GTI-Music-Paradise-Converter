@@ -1,5 +1,7 @@
 # PMD GTI-Music Paradise Converter
 
+V1.1: Shared native decoder; 111 ALAC tracks took 15.52 s instead of 127.00 s (four jobs, same PC).
+
 A Windows application for converting BCSTM audio from the Japanese and North American versions of Pokémon Mystery Dungeon: Gates to Infinity into common audio formats with track names and metadata.
 
 ## System requirements
@@ -54,6 +56,6 @@ The original application code is licensed under GPL-3.0-or-later. Third-party so
 - [THIRD_PARTY.md](THIRD_PARTY.md): third-party license notices and credits
 - [BUILD_AND_REPRODUCE.md](BUILD_AND_REPRODUCE.md): build and reproduction instructions
 - Inside the Windows x64 distribution ZIP: license texts and notices are included in `LICENSE`, `THIRD_PARTY.md`, and `_internal/licenses/`.
-- [Corresponding sources](https://github.com/motini4108n4/PMD-GTI-Music-Paradise-Converter/releases/tag/v1.0-source): application and third-party component sources and build materials.
+- [Corresponding sources](https://github.com/motini4108n4/PMD-GTI-Music-Paradise-Converter/releases/tag/v1.1-source): application and third-party component sources and build materials.
 
 Rights to game names, trademarks, music and images remain with their respective owners. This is an unofficial fan-made tool.
