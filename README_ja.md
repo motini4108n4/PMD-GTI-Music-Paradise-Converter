@@ -1,5 +1,7 @@
 # PMD GTI-Music Paradise Converter
 
+V1.1：共通ネイティブDLLによる復号高速化。4並列の111曲ALAC変換は127.00秒→15.52秒（同一PC）。
+
 『ポケモン不思議のダンジョン ～マグナゲートと∞迷宮～』の日本版・北米版のBCSTM音声を、曲名やタグ情報を付けて一般的な音声形式へ変換するWindows向けアプリです。
 
 ## 動作環境
@@ -54,6 +56,6 @@ GUIは日本語・英語・韓国語・簡体字中国語・繁体字中国語�
 - [THIRD_PARTY.md](THIRD_PARTY.md)：第三者ライセンスとクレジット
 - [BUILD_AND_REPRODUCE.md](BUILD_AND_REPRODUCE.md)：ビルド・再現手順
 - Windows x64配布ZIP内：`LICENSE`、`THIRD_PARTY.md`、`_internal/licenses/`にライセンス・通知を収録しています。
-- [対応ソース一式](https://github.com/motini4108n4/PMD-GTI-Music-Paradise-Converter/releases/tag/v1.0-source)：アプリおよび第三者コンポーネントのソース、ビルド資料。
+- [対応ソース一式](https://github.com/motini4108n4/PMD-GTI-Music-Paradise-Converter/releases/tag/v1.1-source)：アプリおよび第三者コンポーネントのソース、ビルド資料。
 
 ゲームの名称・商標・楽曲・画像等の権利は各権利者に帰属します。本ツールは非公式のファン制作物です。
