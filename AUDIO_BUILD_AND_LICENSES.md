@@ -1,6 +1,6 @@
 # Audio runtime build and licensing
 
-The GTI candidate reuses the USUM review build of FFmpeg 9.1, ffprobe and libmp3lame-0.dll. The binaries contained absolute compiler source paths. The GTI copies have those NUL-terminated diagnostic strings replaced with length-preserving anonymous paths. No executable instructions were patched. Original and resulting SHA-256 values are in app_source/source-audio-runtime.lock.json and audio-runtime.lock.json. The audio source ZIP is the unchanged shared USUM corresponding-source archive.
+The GTI release uses the shared USUM build of FFmpeg 9.1, ffprobe and libmp3lame-0.dll. The binaries contained absolute compiler source paths. The GTI copies have those NUL-terminated diagnostic strings replaced with length-preserving anonymous paths. No executable instructions were patched. Original and resulting SHA-256 values are in source-audio-runtime.lock.json and audio-runtime.lock.json. The audio source ZIP is the unchanged shared USUM corresponding-source archive.
 
 After building the shared audio source, or when using the reviewed USUM binaries, run
 

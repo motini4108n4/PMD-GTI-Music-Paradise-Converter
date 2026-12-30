@@ -1,0 +1,1667 @@
+[
+  {
+    "id": "BGM_SYS_MENU",
+    "bcstm": "BGM_SYS_MENU.bcstm",
+    "number": 1,
+    "unused": false,
+    "titles": {
+      "ja": "トップメニュー",
+      "en": "Main Menu",
+      "fr": "Menu Principal",
+      "de": "Hauptmenü",
+      "it": "Menu principale",
+      "es": "Menú principal"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_METAMORPHOSIS",
+    "bcstm": "BGM_EVE_METAMORPHOSIS.bcstm",
+    "number": 2,
+    "unused": false,
+    "titles": {
+      "ja": "すがたが……ポケモンに……",
+      "en": "I Look Like a Pokémon!",
+      "fr": "C'est moi, ça ?!",
+      "de": "Plötzlich Pokémon!",
+      "it": "Sono... un Pokémon!",
+      "es": "Soy… ¡un Pokémon!"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_HAPPY",
+    "bcstm": "BGM_EVE_HAPPY.bcstm",
+    "number": 3,
+    "unused": false,
+    "titles": {
+      "ja": "はじめての出会い",
+      "en": "Our First Meeting",
+      "fr": "Première Rencontre",
+      "de": "Erste Begegnung",
+      "it": "Il primo incontro",
+      "es": "Primer encuentro"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_01",
+    "bcstm": "BGM_DUN_01.bcstm",
+    "number": 4,
+    "unused": false,
+    "titles": {
+      "ja": "でこぼこ山",
+      "en": "Ragged Mountain",
+      "fr": "Le Mont Bosselé",
+      "de": "Stufenberg",
+      "it": "Il Monte Saliscendi",
+      "es": "El Monte Quebrado"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_CLEAR",
+    "bcstm": "BGM_EVE_CLEAR.bcstm",
+    "number": 5,
+    "unused": false,
+    "titles": {
+      "ja": "いらいクリア！",
+      "en": "Great Job!",
+      "fr": "Mission Accomplie !",
+      "de": "Job geschafft!",
+      "it": "Missione compiuta!",
+      "es": "¡Misión cumplida!"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_MAP_PARADISE_01",
+    "bcstm": "BGM_MAP_PARADISE_01.bcstm",
+    "number": 6,
+    "unused": false,
+    "titles": {
+      "ja": "ポケモンパラダイス１",
+      "en": "Pokémon Paradise",
+      "fr": "Pokéden 1",
+      "de": "Pokémon-Paradies 1",
+      "it": "Poképaradiso 1",
+      "es": "Paraíso Pokémon 1"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_MAP_TOWN_01",
+    "bcstm": "BGM_MAP_TOWN_01.bcstm",
+    "number": 7,
+    "unused": false,
+    "titles": {
+      "ja": "よっておいで！　宿場町！",
+      "en": "Come on in to Post Town!",
+      "fr": "Entrez au Village Relais !",
+      "de": "Willkommen in Raststadt!",
+      "it": "Vieni anche tu a Villaristoro!",
+      "es": "Rumbo a Villa Reposo"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_NAZO_02",
+    "bcstm": "BGM_EVE_NAZO_02.bcstm",
+    "number": 8,
+    "unused": false,
+    "titles": {
+      "ja": "宿場町の大工",
+      "en": "The Carpenter of Post Town",
+      "fr": "Le Charpentier du Village",
+      "de": "Der Baumeister von Raststadt",
+      "it": "Il carpentiere di Villaristoro",
+      "es": "El constructor de la villa"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_02",
+    "bcstm": "BGM_DUN_02.bcstm",
+    "number": 9,
+    "unused": false,
+    "titles": {
+      "ja": "石の洞窟",
+      "en": "Stony Cave",
+      "fr": "La Grotte de Pierre",
+      "de": "Felsenhöhle",
+      "it": "La Grotta di Pietra",
+      "es": "La Cueva Rocosa"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_NAZO_03",
+    "bcstm": "BGM_EVE_NAZO_03.bcstm",
+    "number": 10,
+    "unused": false,
+    "titles": {
+      "ja": "ヘンだよね……？",
+      "en": "That Is Odd...",
+      "fr": "Comme c'est étrange...",
+      "de": "Da stimmt doch was nicht!",
+      "it": "Strano... proprio strano...",
+      "es": "Qué extraño…"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_03",
+    "bcstm": "BGM_DUN_03.bcstm",
+    "number": 11,
+    "unused": false,
+    "titles": {
+      "ja": "カゲロウ峠",
+      "en": "Hazy Pass",
+      "fr": "Le Col du Mirage",
+      "de": "Wandelpass",
+      "it": "La Cresta Calura",
+      "es": "La Cresta Calima"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_NAZO_01",
+    "bcstm": "BGM_EVE_NAZO_01.bcstm",
+    "number": 12,
+    "unused": false,
+    "titles": {
+      "ja": "夢の中の声",
+      "en": "The Voice in the Dreams",
+      "fr": "La Voix du Rêve",
+      "de": "Die Stimme im Traum",
+      "it": "La voce del sogno",
+      "es": "Una voz en sueños"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_FEAR_01",
+    "bcstm": "BGM_EVE_FEAR_01.bcstm",
+    "number": 13,
+    "unused": false,
+    "titles": {
+      "ja": "せまるきょうふ",
+      "en": "The Coming Danger",
+      "fr": "Menace Oppressante",
+      "de": "Schleichende Angst",
+      "it": "Pericolo incombente",
+      "es": "Amenaza inminente"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_BOSS_01",
+    "bcstm": "BGM_EVE_BOSS_01.bcstm",
+    "number": 14,
+    "unused": false,
+    "titles": {
+      "ja": "ボスバトル！",
+      "en": "Battling the Boss",
+      "fr": "Combat de Boss !",
+      "de": "Bosskampf",
+      "it": "Lotta contro il boss!",
+      "es": "Combate contra el jefe"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_THEME_DESPAIR_L1",
+    "bcstm": "BGM_EVE_THEME_DESPAIR_L1.bcstm",
+    "number": 15,
+    "unused": false,
+    "titles": {
+      "ja": "絶望　ライトアレンジ",
+      "en": "Despair: Light Arrangement",
+      "fr": "Désespoir - remix",
+      "de": "Gram, leichtes Arrangement",
+      "it": "Disperazione (leggero)",
+      "es": "Desaliento (arreglo suave)"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_THEME_DESPAIR_L3",
+    "bcstm": "BGM_EVE_THEME_DESPAIR_L3.bcstm",
+    "number": 16,
+    "unused": false,
+    "titles": {
+      "ja": "絶望　スーパーライト",
+      "en": "Despair: Super Light",
+      "fr": "Désespoir - remix léger",
+      "de": "Gram, sehr leichtes Arrangement",
+      "it": "Disperazione (leggerissimo)",
+      "es": "Desaliento (supersuave)"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_THEME_HOPE_L2",
+    "bcstm": "BGM_EVE_THEME_HOPE_L2.bcstm",
+    "number": 17,
+    "unused": false,
+    "titles": {
+      "ja": "希望　ライトアレンジ２",
+      "en": "Hope: Light Arrangement 2",
+      "fr": "Espoir - remix 2",
+      "de": "Hoffnung, sehr leichtes Arr. 2",
+      "it": "Speranza (leggero 2)",
+      "es": "Esperanza (arreglo suave 2)"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_25",
+    "bcstm": "BGM_DUN_25.bcstm",
+    "number": 18,
+    "unused": false,
+    "titles": {
+      "ja": "カゲロウ峠　高地",
+      "en": "Hazy Pass (Highlands)",
+      "fr": "Les Hauteurs du Col du Mirage",
+      "de": "Plateau auf dem Wandelpass",
+      "it": "La Cresta Calura (alture)",
+      "es": "En lo alto de la cresta"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_THEME_HOPE_L1",
+    "bcstm": "BGM_EVE_THEME_HOPE_L1.bcstm",
+    "number": 19,
+    "unused": false,
+    "titles": {
+      "ja": "希望　ライトアレンジ１",
+      "en": "Hope: Light Arrangement 1",
+      "fr": "Espoir - remix 1",
+      "de": "Hoffnung, leichtes Arrangement 1",
+      "it": "Speranza (leggero 1)",
+      "es": "Esperanza (arreglo suave 1)"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_14",
+    "bcstm": "BGM_DUN_14.bcstm",
+    "number": 20,
+    "unused": false,
+    "titles": {
+      "ja": "トントン山",
+      "en": "Stompstump Peak",
+      "fr": "Le Mont Toc Toc",
+      "de": "Klopfberg",
+      "it": "Il Monte Toc Toc",
+      "es": "El Monte Leño"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_METAMORPHOSIS_02",
+    "bcstm": "BGM_EVE_METAMORPHOSIS_02.bcstm",
+    "number": 21,
+    "unused": false,
+    "titles": {
+      "ja": "不思議な世界",
+      "en": "A Mysterious World",
+      "fr": "Un Monde Étrange",
+      "de": "Wundersame Welt",
+      "it": "Un mondo misterioso",
+      "es": "Mundo misterioso"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_COMICAL",
+    "bcstm": "BGM_EVE_COMICAL.bcstm",
+    "number": 22,
+    "unused": false,
+    "titles": {
+      "ja": "みんな　なんなんだよ……",
+      "en": "What's Wrong with Everyone?",
+      "fr": "Qu'avez-vous donc tous ?",
+      "de": "Was ist nur in sie gefahren?",
+      "it": "Ma cos'hanno tutti?",
+      "es": "¿Qué les pasa a todos?"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_05",
+    "bcstm": "BGM_DUN_05.bcstm",
+    "number": 23,
+    "unused": false,
+    "titles": {
+      "ja": "荒れ果て谷",
+      "en": "Desolate Canyon",
+      "fr": "La Vallée Dévastée",
+      "de": "Kargschlucht",
+      "it": "La Valle Abbandonata",
+      "es": "El Desfiladero Umbrío"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_FEAR_03",
+    "bcstm": "BGM_EVE_FEAR_03.bcstm",
+    "number": 24,
+    "unused": false,
+    "titles": {
+      "ja": "せまるきょうふ　アレンジ",
+      "en": "The Coming Danger: Arrangement",
+      "fr": "Menace Oppressante - remix",
+      "de": "Schleichende Angst, Arrangement",
+      "it": "Pericolo incombente (arrang.)",
+      "es": "Amenaza inminente (arreglo)"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_OFFENSIV_02",
+    "bcstm": "BGM_EVE_OFFENSIV_02.bcstm",
+    "number": 25,
+    "unused": false,
+    "titles": {
+      "ja": "ポケモンの仲間達",
+      "en": "Pokémon Friends",
+      "fr": "Mes amis les Pokémon",
+      "de": "Pokémon-Freunde",
+      "it": "I compagni Pokémon",
+      "es": "Compañeros Pokémon"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_THEME_HOPE",
+    "bcstm": "BGM_EVE_THEME_HOPE.bcstm",
+    "number": 26,
+    "unused": false,
+    "titles": {
+      "ja": "希望のテーマ",
+      "en": "Stirrings of Hope",
+      "fr": "Espoir - thème",
+      "de": "Die Hoffnung",
+      "it": "Speranza",
+      "es": "Tema de la esperanza"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_THEME_HOPE_MARCH",
+    "bcstm": "BGM_EVE_THEME_HOPE_MARCH.bcstm",
+    "number": 27,
+    "unused": false,
+    "titles": {
+      "ja": "希望のテーマ　マーチ",
+      "en": "Stirrings of Hope: March",
+      "fr": "Marche de l'Espoir - thème",
+      "de": "Die Hoffnung, Marsch",
+      "it": "Speranza (marcia)",
+      "es": "Marcha de la esperanza"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_MAP_PARADISE_03",
+    "bcstm": "BGM_MAP_PARADISE_03.bcstm",
+    "number": 28,
+    "unused": false,
+    "titles": {
+      "ja": "ポケモンパラダイス２",
+      "en": "Pokémon Paradise: Reprise",
+      "fr": "Pokéden 2",
+      "de": "Pokémon-Paradies 2",
+      "it": "Poképaradiso 2",
+      "es": "Paraíso Pokémon 2"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_SYS_MINIGAME_01",
+    "bcstm": "BGM_SYS_MINIGAME_01.bcstm",
+    "number": 29,
+    "unused": false,
+    "titles": {
+      "ja": "Ｖルーレット！",
+      "en": "V-Wheeeeeel!!!",
+      "fr": "V-Roulette !",
+      "de": "V-Roulette!",
+      "it": "La Roulette-V!",
+      "es": "La Ruleta V"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_SHOP",
+    "bcstm": "BGM_DUN_SHOP.bcstm",
+    "number": 30,
+    "unused": false,
+    "titles": {
+      "ja": "カクレオンのお店",
+      "en": "Kecleon Shop",
+      "fr": "Marché Kecleon",
+      "de": "Kecleon-Laden",
+      "it": "Il negozio di Kecleon",
+      "es": "El Bazar Kecleon"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_STEAL",
+    "bcstm": "BGM_DUN_STEAL.bcstm",
+    "number": 31,
+    "unused": false,
+    "titles": {
+      "ja": "わるものだぁ！",
+      "en": "Stop, Thief!",
+      "fr": "Alerte !",
+      "de": "Haltet den Dieb!",
+      "it": "Fermo là, briccone!",
+      "es": "¡Al ladrón!"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_THEME_DAIHYOUGA_02",
+    "bcstm": "BGM_EVE_THEME_DAIHYOUGA_02.bcstm",
+    "number": 32,
+    "unused": false,
+    "titles": {
+      "ja": "氷の秘境　アレンジ１",
+      "en": "Icy Sanctum: Arrangement 1",
+      "fr": "Terres de Glace - remix",
+      "de": "Unerforschtes Eis, Arrangement 1",
+      "it": "Gelida terra recondita (arrang. 1)",
+      "es": "El erial de hielo (arreglo 1)"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_04",
+    "bcstm": "BGM_DUN_04.bcstm",
+    "number": 33,
+    "unused": false,
+    "titles": {
+      "ja": "シキサイの森",
+      "en": "Inflora Forest",
+      "fr": "La Forêt Bigarrée",
+      "de": "Farbenwald",
+      "it": "La Foresta dei Colori",
+      "es": "El Bosque Cromático"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_CALM_01",
+    "bcstm": "BGM_EVE_CALM_01.bcstm",
+    "number": 34,
+    "unused": false,
+    "titles": {
+      "ja": "やさしさにふれて",
+      "en": "Touched by Kindness",
+      "fr": "Gentillesse Émouvante",
+      "de": "Warm ums Herz",
+      "it": "Una grande gentilezza",
+      "es": "Bondad conmovedora"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_GOODNIGHT",
+    "bcstm": "BGM_EVE_GOODNIGHT.bcstm",
+    "number": 35,
+    "unused": false,
+    "titles": {
+      "ja": "おやすみなさい",
+      "en": "Good Night",
+      "fr": "Bonne Nuit",
+      "de": "Gute Nacht",
+      "it": "Buonanotte",
+      "es": "Buenas noches"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_OKUSOKO_01",
+    "bcstm": "BGM_EVE_OKUSOKO_01.bcstm",
+    "number": 36,
+    "unused": false,
+    "titles": {
+      "ja": "奥底にひそむもの",
+      "en": "Mysteries Within",
+      "fr": "Dans les Profondeurs",
+      "de": "Gefahr aus der Tiefe",
+      "it": "Nel profondo",
+      "es": "Oculto en el interior"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_BENRI_01",
+    "bcstm": "BGM_EVE_BENRI_01.bcstm",
+    "number": 37,
+    "unused": false,
+    "titles": {
+      "ja": "ポケモンの仲間達　アレンジ",
+      "en": "Pokémon Friends: Arrangement",
+      "fr": "Mes amis les Pokémon - remix",
+      "de": "Pokémon-Freunde, Arrangement",
+      "it": "I compagni Pokémon (arrang.)",
+      "es": "Compañeros Pokémon (arreglo)"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_15",
+    "bcstm": "BGM_DUN_15.bcstm",
+    "number": 38,
+    "unused": false,
+    "titles": {
+      "ja": "ドウコクの谷",
+      "en": "Crags of Lament",
+      "fr": "La Vallée de Larmes",
+      "de": "Jammertal",
+      "it": "La Valle del Pianto",
+      "es": "El Valle del Lamento"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_26",
+    "bcstm": "BGM_DUN_26.bcstm",
+    "number": 39,
+    "unused": false,
+    "titles": {
+      "ja": "ドウコクの谷　奥地",
+      "en": "Within the Crags of Lament",
+      "fr": "Au fond de la Vallée de Larmes",
+      "de": "Im Jammertal",
+      "it": "La Valle del Pianto (nel fondo)",
+      "es": "En el corazón del valle"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_MAP_TOWN_02",
+    "bcstm": "BGM_MAP_TOWN_02.bcstm",
+    "number": 40,
+    "unused": false,
+    "titles": {
+      "ja": "夢と希望と",
+      "en": "Dreams and Hopes",
+      "fr": "Rêve et Espoir",
+      "de": "Zwischen Traum und Hoffnung",
+      "it": "Sogni e speranze",
+      "es": "Sueños y esperanzas"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_THEME_DAIHYOUGA_03",
+    "bcstm": "BGM_EVE_THEME_DAIHYOUGA_03.bcstm",
+    "number": 41,
+    "unused": false,
+    "titles": {
+      "ja": "氷の秘境　アレンジ２",
+      "en": "Icy Sanctum: Arrangement 2",
+      "fr": "Terres de Glace - remix 2",
+      "de": "Unerforschtes Eis, Arrangement 2",
+      "it": "Gelida terra recondita (arrang. 2)",
+      "es": "El erial de hielo (arreglo 2)"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_MAGNAGATE",
+    "bcstm": "BGM_EVE_MAGNAGATE.bcstm",
+    "number": 42,
+    "unused": false,
+    "titles": {
+      "ja": "マグナゲート",
+      "en": "Magnagate",
+      "fr": "Magna Porta",
+      "de": "Magnaportal",
+      "it": "I Metaportali",
+      "es": "El Magnoportal"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_SEND_OFF",
+    "bcstm": "BGM_EVE_SEND_OFF.bcstm",
+    "number": 43,
+    "unused": false,
+    "titles": {
+      "ja": "たくした思い",
+      "en": "A Friend's Decision",
+      "fr": "Souvenirs Confiés",
+      "de": "Anvertraute Gefühle",
+      "it": "Un gesto di amicizia",
+      "es": "Confío en ti"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_17",
+    "bcstm": "BGM_DUN_17.bcstm",
+    "number": 44,
+    "unused": false,
+    "titles": {
+      "ja": "地脈のはざま",
+      "en": "Telluric Path",
+      "fr": "Le Couloir Tellurique",
+      "de": "Geoschlucht",
+      "it": "La Gola Tellurica",
+      "es": "El Paso Telúrico"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_THEME_DAIHYOUGA_01",
+    "bcstm": "BGM_EVE_THEME_DAIHYOUGA_01.bcstm",
+    "number": 45,
+    "unused": false,
+    "titles": {
+      "ja": "氷の秘境",
+      "en": "Icy Sanctum",
+      "fr": "Terres de Glace",
+      "de": "Unerforschtes Eis",
+      "it": "Gelida terra recondita",
+      "es": "El erial de hielo"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_13",
+    "bcstm": "BGM_DUN_13.bcstm",
+    "number": 46,
+    "unused": false,
+    "titles": {
+      "ja": "大氷河",
+      "en": "Great Glacier",
+      "fr": "Le Grand Glacier",
+      "de": "Riesengletscher",
+      "it": "Gran Ghiacciaio",
+      "es": "El Gran Glaciar"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_16",
+    "bcstm": "BGM_DUN_16.bcstm",
+    "number": 47,
+    "unused": false,
+    "titles": {
+      "ja": "氷の地下道",
+      "en": "Glacial Underpass",
+      "fr": "Les Caves de Glace",
+      "de": "Eistunnel",
+      "it": "Il Cunicolo Gelido",
+      "es": "El Paso Glacial"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_06",
+    "bcstm": "BGM_DUN_06.bcstm",
+    "number": 48,
+    "unused": false,
+    "titles": {
+      "ja": "グレッシャーパレス",
+      "en": "Glacier Palace",
+      "fr": "Le Palais de Glace",
+      "de": "Eispalast",
+      "it": "Il Palazzo di Ghiaccio",
+      "es": "El Palacio Glacial"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_27",
+    "bcstm": "BGM_DUN_27.bcstm",
+    "number": 49,
+    "unused": false,
+    "titles": {
+      "ja": "グレッシャーパレス　最上部",
+      "en": "Glacier Palace (Reaches)",
+      "fr": "Sommet du Palais de Glace",
+      "de": "Im Eispalast",
+      "it": "Il Palazzo di Ghiaccio (sommità)",
+      "es": "En las agujas del palacio"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_OKUSOKO_02",
+    "bcstm": "BGM_EVE_OKUSOKO_02.bcstm",
+    "number": 50,
+    "unused": false,
+    "titles": {
+      "ja": "奥底にひそむもの　アレンジ１",
+      "en": "Mysteries Within: Arrangement 1",
+      "fr": "Dans les profondeurs - remix 1",
+      "de": "Gefahr aus der Tiefe, Arr. 1",
+      "it": "Nel profondo (arrangiamento 1)",
+      "es": "Oculto en el interior (arreglo 1)"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_REFORM",
+    "bcstm": "BGM_EVE_REFORM.bcstm",
+    "number": 51,
+    "unused": false,
+    "titles": {
+      "ja": "思いやりと真心と",
+      "en": "Sympathy and Sincerity",
+      "fr": "Prévenance et Sincérité",
+      "de": "Von ganzem Herzen",
+      "it": "Premura e sincerità",
+      "es": "Entrega y sinceridad"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_18",
+    "bcstm": "BGM_DUN_18.bcstm",
+    "number": 52,
+    "unused": false,
+    "titles": {
+      "ja": "ゲノウエア間道",
+      "en": "Kilionea Road",
+      "fr": "Le Détour Vésuvien",
+      "de": "Genovea-Pfad",
+      "it": "Il Sentiero Kelouea",
+      "es": "El Sendero Pompeyo"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_MONSTERHOUSE",
+    "bcstm": "BGM_DUN_MONSTERHOUSE.bcstm",
+    "number": 53,
+    "unused": false,
+    "titles": {
+      "ja": "モンスターハウスだ！",
+      "en": "It's a Monster House!",
+      "fr": "Maison de Monstres !",
+      "de": "Ein Monster-Raum!",
+      "it": "Un covo di Pokémon!",
+      "es": "¡Un nido de monstruos!"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_08",
+    "bcstm": "BGM_DUN_08.bcstm",
+    "number": 54,
+    "unused": false,
+    "titles": {
+      "ja": "闇夜の森",
+      "en": "Forest of Shadows",
+      "fr": "La Forêt Nuit Noire",
+      "de": "Finsterforst",
+      "it": "La Foresta Nottenera",
+      "es": "El Bosque Mantoscuro"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_FUON_01",
+    "bcstm": "BGM_EVE_FUON_01.bcstm",
+    "number": 55,
+    "unused": false,
+    "titles": {
+      "ja": "やみにまぎれて",
+      "en": "Hiding in the Shadows",
+      "fr": "Caché dans les Ténèbres",
+      "de": "Im Schutz der Dunkelheit",
+      "it": "Nascondendosi nell'ombra",
+      "es": "Al amparo de la oscuridad"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_TENSION_01",
+    "bcstm": "BGM_EVE_TENSION_01.bcstm",
+    "number": 56,
+    "unused": false,
+    "titles": {
+      "ja": "暗がりの中で……",
+      "en": "In the Dark",
+      "fr": "Dans l'Obscurité...",
+      "de": "Im Dunkeln…",
+      "it": "Nel buio...",
+      "es": "En las tinieblas"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_11",
+    "bcstm": "BGM_DUN_11.bcstm",
+    "number": 57,
+    "unused": false,
+    "titles": {
+      "ja": "あかつきの山岳",
+      "en": "Daybreak Ridge",
+      "fr": "Le Mont du Matin",
+      "de": "Auroraberg",
+      "it": "I Monti Aurora",
+      "es": "La Cordillera Aurora"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_28",
+    "bcstm": "BGM_DUN_28.bcstm",
+    "number": 58,
+    "unused": false,
+    "titles": {
+      "ja": "あかつきの山岳　高地",
+      "en": "Daybreak Ridge (Highlands)",
+      "fr": "Les Hauteurs du Mont du Matin",
+      "de": "Plateau auf dem Auroraberg",
+      "it": "I Monti Aurora (alture)",
+      "es": "En lo alto de la cordillera"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_SAZANDORA_01",
+    "bcstm": "BGM_EVE_SAZANDORA_01.bcstm",
+    "number": 59,
+    "unused": false,
+    "titles": {
+      "ja": "急襲！　サザンドラ！",
+      "en": "Hydreigon's Ambush!",
+      "fr": "Trioxhydre Attaque !",
+      "de": "Trikephalo greift an!",
+      "it": "Allarme! Hydreigon!",
+      "es": "¡El ataque de Hydreigon!"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_09",
+    "bcstm": "BGM_DUN_09.bcstm",
+    "number": 60,
+    "unused": false,
+    "titles": {
+      "ja": "イエローキャニオン",
+      "en": "Ochre Quarry",
+      "fr": "Le Canyon Jaune",
+      "de": "Gelber Canyon",
+      "it": "Il Canyon Giallo",
+      "es": "El Cañón Ámbar"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_19",
+    "bcstm": "BGM_DUN_19.bcstm",
+    "number": 61,
+    "unused": false,
+    "titles": {
+      "ja": "カレカレ草原",
+      "en": "Withered Savanna",
+      "fr": "La Brousse Aride",
+      "de": "Dörrsteppe",
+      "it": "La Landa Secca",
+      "es": "La Sabana Marchita"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_10",
+    "bcstm": "BGM_DUN_10.bcstm",
+    "number": 62,
+    "unused": false,
+    "titles": {
+      "ja": "風穴の丘",
+      "en": "Holehills",
+      "fr": "Les Monts Troglodytes",
+      "de": "Hohlhügel",
+      "it": "I Colli Bucherellati",
+      "es": "Hoquemonte"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_TORIDE",
+    "bcstm": "BGM_EVE_TORIDE.bcstm",
+    "number": 63,
+    "unused": false,
+    "titles": {
+      "ja": "しかけられたワナ",
+      "en": "The Trap Is Set",
+      "fr": "Le Piège Tendu",
+      "de": "Das ist eine Falle!",
+      "it": "Una trappola",
+      "es": "Tendiendo la trampa…"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_DOGFIGHT",
+    "bcstm": "BGM_EVE_DOGFIGHT.bcstm",
+    "number": 64,
+    "unused": false,
+    "titles": {
+      "ja": "決戦！　風穴の丘！",
+      "en": "The Heroes of Holehills",
+      "fr": "Bataille aux Monts Troglodytes !",
+      "de": "Entscheidung auf dem Hohlhügel",
+      "it": "Scontro sui Colli Bucherellati!",
+      "es": "Duelo final en Hoquemonte"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_20",
+    "bcstm": "BGM_DUN_20.bcstm",
+    "number": 65,
+    "unused": false,
+    "titles": {
+      "ja": "カエン砂漠",
+      "en": "Scorching Desert",
+      "fr": "Le Désert Brûlant",
+      "de": "Glutwüste",
+      "it": "Il Deserto Rovente",
+      "es": "El Desierto Chamusca"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_FEAR_02",
+    "bcstm": "BGM_EVE_FEAR_02.bcstm",
+    "number": 66,
+    "unused": false,
+    "titles": {
+      "ja": "キュレム接近！",
+      "en": "Confronting Kyurem",
+      "fr": "Kyurem Approche",
+      "de": "Kyurem naht!",
+      "it": "Kyurem sempre più vicino!",
+      "es": "¡Llega Kyurem!"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_THEME_DESPAIR_HV1",
+    "bcstm": "BGM_EVE_THEME_DESPAIR_HV1.bcstm",
+    "number": 67,
+    "unused": false,
+    "titles": {
+      "ja": "絶望　ヘビーアレンジ",
+      "en": "Despair: Heavy Arrangement",
+      "fr": "Désespoir - remix heavy",
+      "de": "Gram, schweres Arrangement",
+      "it": "Disperazione (grave)",
+      "es": "Desaliento (arreglo fuerte)"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_OKUSOKO_03",
+    "bcstm": "BGM_EVE_OKUSOKO_03.bcstm",
+    "number": 68,
+    "unused": false,
+    "titles": {
+      "ja": "奥底にひそむもの　アレンジ２",
+      "en": "Mysteries Within: Arrangement 2",
+      "fr": "Dans les profondeurs - remix 2",
+      "de": "Gefahr aus der Tiefe, Arr. 2",
+      "it": "Nel profondo (arrangiamento 2)",
+      "es": "Oculto en el interior (arreglo 2)"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_THEME_HOPE_L3",
+    "bcstm": "BGM_EVE_THEME_HOPE_L3.bcstm",
+    "number": 69,
+    "unused": false,
+    "titles": {
+      "ja": "希望　ライトアレンジ３",
+      "en": "Hope: Light Arrangement 3",
+      "fr": "Espoir - remix 3",
+      "de": "Hoffnung, leichtes Arrangement 3",
+      "it": "Speranza (leggero 3)",
+      "es": "Esperanza (arreglo suave 3)"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_21",
+    "bcstm": "BGM_DUN_21.bcstm",
+    "number": 70,
+    "unused": false,
+    "titles": {
+      "ja": "シアンの迷い道",
+      "en": "Tyrian Maze",
+      "fr": "Le Dédale Zinzolin",
+      "de": "Wirrweg",
+      "it": "Il Dedalo Tornasole",
+      "es": "El Laberinto Malva"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_29",
+    "bcstm": "BGM_DUN_29.bcstm",
+    "number": 71,
+    "unused": false,
+    "titles": {
+      "ja": "シアンの迷い道　最奥部",
+      "en": "Tyrian Maze (Inner Chamber)",
+      "fr": "Le Cœur du Dédale Zinzolin",
+      "de": "Im Wirrweg",
+      "it": "Il Dedalo Tornasole (nel fondo)",
+      "es": "En lo profundo del laberinto"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_22",
+    "bcstm": "BGM_DUN_22.bcstm",
+    "number": 72,
+    "unused": false,
+    "titles": {
+      "ja": "グレッシャーパレス　東の塔",
+      "en": "Glacier Palace (Eastern Spire)",
+      "fr": "Palais de Glace - Tour Est",
+      "de": "Eispalast - Ostturm",
+      "it": "Il Palazzo di Ghiaccio (T. Est)",
+      "es": "El Palacio Glacial (Torre Este)"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_23",
+    "bcstm": "BGM_DUN_23.bcstm",
+    "number": 73,
+    "unused": false,
+    "titles": {
+      "ja": "グレッシャーパレス　西の塔",
+      "en": "Glacier Palace (Western Spire)",
+      "fr": "Palais de Glace - Tour Ouest",
+      "de": "Eispalast - Westturm",
+      "it": "Il Palazzo di Ghiaccio (T. Ovest)",
+      "es": "El Palacio Glacial (Torre Oeste)"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_24",
+    "bcstm": "BGM_DUN_24.bcstm",
+    "number": 74,
+    "unused": false,
+    "titles": {
+      "ja": "グレッシャーパレス　大結晶の塔",
+      "en": "Glacier Palace (Great Spire)",
+      "fr": "Palais de Glace - Tour du Cristal",
+      "de": "Eispalast - Riesenkristallturm",
+      "it": "Il Palazzo di Ghiaccio (Cristallo)",
+      "es": "La Torre del Gigacristal"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_BOSSAPPEAR",
+    "bcstm": "BGM_EVE_BOSSAPPEAR.bcstm",
+    "number": 75,
+    "unused": false,
+    "titles": {
+      "ja": "運命を守るもの",
+      "en": "Guardian of Fate",
+      "fr": "Le Protecteur du Destin",
+      "de": "Wächter des Schicksals",
+      "it": "Il guardiano del destino",
+      "es": "El guardián del destino"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_BOSS_KYUREMU",
+    "bcstm": "BGM_EVE_BOSS_KYUREMU.bcstm",
+    "number": 76,
+    "unused": false,
+    "titles": {
+      "ja": "キュレム！　宿命の戦い！",
+      "en": "Clash with Kyurem!",
+      "fr": "Kyurem ! Un combat prédestiné",
+      "de": "Kampf gegen Kyurem!",
+      "it": "Kyurem! L'incontro fatale!",
+      "es": "¡Duelo mortal con Kyurem!"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_THEME_DESPAIR_HV2",
+    "bcstm": "BGM_EVE_THEME_DESPAIR_HV2.bcstm",
+    "number": 77,
+    "unused": false,
+    "titles": {
+      "ja": "絶望　ハイパーヘビー",
+      "en": "Despair: Super Heavy",
+      "fr": "Désespoir - remix super heavy",
+      "de": "Gram, sehr schweres Arrangement",
+      "it": "Disperazione (gravissimo)",
+      "es": "Desaliento (superfuerte)"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_GANBARE_INTRO",
+    "bcstm": "BGM_EVE_GANBARE_INTRO.bcstm",
+    "number": 78,
+    "unused": false,
+    "titles": {
+      "ja": "きこえる……",
+      "en": "I Can Hear It, Too...",
+      "fr": "Je peux les entendre...",
+      "de": "Ich kann es hören…",
+      "it": "Riesco a sentirlo...",
+      "es": "Puedo oírlo…"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_GANBARE",
+    "bcstm": "BGM_EVE_GANBARE.bcstm",
+    "number": 79,
+    "unused": false,
+    "titles": {
+      "ja": "はげましの声",
+      "en": "Voices of Support",
+      "fr": "Exhortations",
+      "de": "Aufmunternde Worte",
+      "it": "Voci d'incoraggiamento",
+      "es": "Voces de ánimo"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_BOSS_HYOUSHOKU_01",
+    "bcstm": "BGM_EVE_BOSS_HYOUSHOKU_01.bcstm",
+    "number": 80,
+    "unused": false,
+    "titles": {
+      "ja": "氷触体戦　ファースト",
+      "en": "The Bittercold (First Battle)",
+      "fr": "Escarmouche avec le Néant Gelé",
+      "de": "Kampf dem Kältekern, Teil 1",
+      "it": "Il Glacies (prima lotta)",
+      "es": "Contra el Ente Gélido 1"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_ZETSUBOU_RETURN",
+    "bcstm": "BGM_EVE_ZETSUBOU_RETURN.bcstm",
+    "number": 81,
+    "unused": false,
+    "titles": {
+      "ja": "失望の風",
+      "en": "Winds of Despair",
+      "fr": "Le Vent du Désespoir",
+      "de": "Wind der Enttäuschung",
+      "it": "Il vento dello sconforto",
+      "es": "El viento de la desesperanza"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_BOSS_HYOUSHOKU_02_INTRO",
+    "bcstm": "BGM_EVE_BOSS_HYOUSHOKU_02_INTRO.bcstm",
+    "number": 82,
+    "unused": false,
+    "titles": {
+      "ja": "もう一度！　あの虹を！",
+      "en": "Bring Back the Rainbows!",
+      "fr": "Encore ! Vers les Arcs-en-ciel !",
+      "de": "Lang lebe der Regenbogen!",
+      "it": "Riportiamo gli arcobaleni!",
+      "es": "¡Vuelven los Arcoíris!"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_BOSS_HYOUSHOKU_02",
+    "bcstm": "BGM_EVE_BOSS_HYOUSHOKU_02.bcstm",
+    "number": 83,
+    "unused": false,
+    "titles": {
+      "ja": "氷触体戦　セカンド",
+      "en": "The Bittercold (Second Battle)",
+      "fr": "Combat avec le Néant Gelé",
+      "de": "Kampf dem Kältekern, Teil 2",
+      "it": "Il Glacies (seconda lotta)",
+      "es": "Contra el Ente Gélido 2"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_ENDING_01",
+    "bcstm": "BGM_EVE_ENDING_01.bcstm",
+    "number": 84,
+    "unused": false,
+    "titles": {
+      "ja": "いつもの景色……そして……",
+      "en": "We're Back... And Now...",
+      "fr": "Paysage familier, puis...",
+      "de": "Es war ein Tag wie jeder andere…",
+      "it": "La nostra cara terra... E ora...",
+      "es": "El regreso… y una nueva partida"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_ENDING_02",
+    "bcstm": "BGM_EVE_ENDING_02.bcstm",
+    "number": 85,
+    "unused": false,
+    "titles": {
+      "ja": "希望の虹",
+      "en": "The Rainbows of Hope",
+      "fr": "Les Arcs-en-ciel de l'Espoir",
+      "de": "Regenbogen der Hoffnung",
+      "it": "Gli Arcobaleni della Speranza",
+      "es": "El Arcoíris de la Esperanza"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_ENDING_03",
+    "bcstm": "BGM_EVE_ENDING_03.bcstm",
+    "number": 86,
+    "unused": false,
+    "titles": {
+      "ja": "平和のうたげ",
+      "en": "Celebration of Peace",
+      "fr": "La Paix Célébrée",
+      "de": "Ein friedliches Festmahl",
+      "it": "Celebrando la pace",
+      "es": "¡Celebremos la paz!"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_ENDING_04",
+    "bcstm": "BGM_EVE_ENDING_04.bcstm",
+    "number": 87,
+    "unused": false,
+    "titles": {
+      "ja": "思い出の家",
+      "en": "A Home to Remember",
+      "fr": "Une maison pleine de Souvenirs",
+      "de": "Ein Haus voller Erinnerungen",
+      "it": "La casa dei ricordi",
+      "es": "Una casa con recuerdos"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_ENDING_05_INTRO",
+    "bcstm": "BGM_EVE_ENDING_05_INTRO.bcstm",
+    "number": 88,
+    "unused": false,
+    "titles": {
+      "ja": "光に包まれて　イントロ",
+      "en": "Wrapped in Light (Intro)",
+      "fr": "Nimbé de Lumière - intro",
+      "de": "Vom Licht umhüllt, Intro",
+      "it": "Avvolti nella luce (intro)",
+      "es": "Baño de luz (intro)"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_ENDING_05",
+    "bcstm": "BGM_EVE_ENDING_05.bcstm",
+    "number": 89,
+    "unused": false,
+    "titles": {
+      "ja": "光に包まれて",
+      "en": "Wrapped in Light",
+      "fr": "Nimbé de Lumière",
+      "de": "Vom Licht umhüllt",
+      "it": "Avvolti nella luce",
+      "es": "Baño de luz"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_ENDING_06",
+    "bcstm": "BGM_EVE_ENDING_06.bcstm",
+    "number": 90,
+    "unused": false,
+    "titles": {
+      "ja": "パラダイスが見えてきた……",
+      "en": "One Last Look at Paradise",
+      "fr": "Dernier Regard sur Pokéden",
+      "de": "Das Paradies vor Augen",
+      "it": "Eccolo! È il Poképaradiso!",
+      "es": "He visto un Paraíso"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_ENDING_07",
+    "bcstm": "BGM_EVE_ENDING_07.bcstm",
+    "number": 91,
+    "unused": false,
+    "titles": {
+      "ja": "キミが忘れても",
+      "en": "Even If You Forget Me",
+      "fr": "Même si tu m'oublies...",
+      "de": "Vergissmeinnicht",
+      "it": "Anche se mi dimenticherai...",
+      "es": "Aunque me olvides"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_ENDING_08",
+    "bcstm": "BGM_EVE_ENDING_08.bcstm",
+    "number": 92,
+    "unused": false,
+    "titles": {
+      "ja": "フリズム",
+      "en": "The Frism",
+      "fr": "Frisme",
+      "de": "Frisma",
+      "it": "Il Frisma",
+      "es": "El Frisma"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_STAFF_CREDIT",
+    "bcstm": "BGM_EVE_STAFF_CREDIT.bcstm",
+    "number": 93,
+    "unused": false,
+    "titles": {
+      "ja": "エンディング",
+      "en": "The End",
+      "fr": "Thème de Fin",
+      "de": "Endsequenz",
+      "it": "Finale",
+      "es": "Fin"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_BOSS_04",
+    "bcstm": "BGM_EVE_BOSS_04.bcstm",
+    "number": 94,
+    "unused": false,
+    "titles": {
+      "ja": "伝説との戦い",
+      "en": "Battling Legends",
+      "fr": "Combat de Légende",
+      "de": "Kampf gegen die Legende",
+      "it": "Contro le leggende",
+      "es": "Combates legendarios"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_12",
+    "bcstm": "BGM_DUN_12.bcstm",
+    "number": 95,
+    "unused": false,
+    "titles": {
+      "ja": "無限大ダンジョン１",
+      "en": "Unlimited Dungeon 1",
+      "fr": "Donjon Infini 1",
+      "de": "Unendlicher Dungeon 1",
+      "it": "Dungeon infinito 1",
+      "es": "Laberinto infinito 1"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_30",
+    "bcstm": "BGM_DUN_30.bcstm",
+    "number": 96,
+    "unused": false,
+    "titles": {
+      "ja": "無限大ダンジョン２",
+      "en": "Unlimited Dungeon 2",
+      "fr": "Donjon Infini 2",
+      "de": "Unendlicher Dungeon 2",
+      "it": "Dungeon infinito 2",
+      "es": "Laberinto infinito 2"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_31",
+    "bcstm": "BGM_DUN_31.bcstm",
+    "number": 97,
+    "unused": false,
+    "titles": {
+      "ja": "無限大ダンジョン３",
+      "en": "Unlimited Dungeon 3",
+      "fr": "Donjon Infini 3",
+      "de": "Unendlicher Dungeon 3",
+      "it": "Dungeon infinito 3",
+      "es": "Laberinto infinito 3"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_01_2",
+    "bcstm": "BGM_DUN_01_2.bcstm",
+    "number": 98,
+    "unused": false,
+    "titles": {
+      "ja": "まぼろしのでこぼこ山",
+      "en": "Illusory Ragged Mountain",
+      "fr": "Mont Bosselé (Illusion)",
+      "de": "Der wundersame Stufenberg",
+      "it": "Il fantomatico Monte Saliscendi",
+      "es": "Monte Quebrado (espejismo)"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_10_2",
+    "bcstm": "BGM_DUN_10_2.bcstm",
+    "number": 99,
+    "unused": false,
+    "titles": {
+      "ja": "まぼろしの風穴の丘",
+      "en": "Illusory Holehills",
+      "fr": "Monts Troglodytes (Illusion)",
+      "de": "Der wundersame Hohlhügel",
+      "it": "I fantomatici Colli Bucherellati",
+      "es": "Hoquemonte (espejismo)"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_DUN_25_2",
+    "bcstm": "BGM_DUN_25_2.bcstm",
+    "number": 100,
+    "unused": false,
+    "titles": {
+      "ja": "まぼろしのカゲロウ峠",
+      "en": "Illusory Hazy Pass",
+      "fr": "Col du Mirage (Illusion)",
+      "de": "Der wundersame Wandelpass",
+      "it": "La fantomatica Cresta Calura",
+      "es": "Cresta Calima (espejismo)"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_SYS_MINIGAME_02",
+    "bcstm": "BGM_SYS_MINIGAME_02.bcstm",
+    "number": 101,
+    "unused": false,
+    "titles": {
+      "ja": "おたからサルベージ",
+      "en": "Sunken Treasure",
+      "fr": "Trésors Engloutis",
+      "de": "Schatztaucher",
+      "it": "Tesori sommersi",
+      "es": "Cazatesoros"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_SYS_MINIGAME_03",
+    "bcstm": "BGM_SYS_MINIGAME_03.bcstm",
+    "number": 102,
+    "unused": false,
+    "titles": {
+      "ja": "ツンベアーホッケー",
+      "en": "Beartic Slide",
+      "fr": "Hockey Polagriffe",
+      "de": "Siberio-Hockey",
+      "it": "Hockey Beartic",
+      "es": "Curling Beartic"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_SYS_OPENING",
+    "bcstm": "BGM_SYS_OPENING.bcstm",
+    "number": 103,
+    "unused": false,
+    "titles": {
+      "ja": "メインテーマ",
+      "en": "Main Theme",
+      "fr": "Thème Principal",
+      "de": "Hauptthema",
+      "it": "Tema principale",
+      "es": "Tema principal"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_TITLECATCH",
+    "bcstm": "BGM_EVE_TITLECATCH.bcstm",
+    "number": 104,
+    "unused": false,
+    "titles": {
+      "ja": "タイトルキャッチ",
+      "en": "Title Theme",
+      "fr": "Thème de l'Écran Titre",
+      "de": "Titelmelodie",
+      "it": "Tema del titolo",
+      "es": "Créditos"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_MAP_PARADISE_04",
+    "bcstm": "BGM_MAP_PARADISE_04.bcstm",
+    "number": 105,
+    "unused": false,
+    "titles": {
+      "ja": "ポケモンパラダイス３",
+      "en": "Pokémon Paradise: Final",
+      "fr": "Pokéden 3",
+      "de": "Pokémon-Paradies 3",
+      "it": "Poképaradiso 3",
+      "es": "Paraíso Pokémon 3"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_FUON_02",
+    "bcstm": "BGM_EVE_FUON_02.bcstm",
+    "number": 106,
+    "unused": false,
+    "titles": {
+      "ja": "ぶきみな冷気",
+      "en": "An Eerie Chill",
+      "fr": "Un Froid Lugubre",
+      "de": "Unheimliche Kälte",
+      "it": "Un freddo inquietante",
+      "es": "Un aire ominoso"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_SKYDIVING",
+    "bcstm": "BGM_EVE_SKYDIVING.bcstm",
+    "number": 107,
+    "unused": false,
+    "titles": {
+      "ja": "ポケモンの世界へ",
+      "en": "To the Pokémon World",
+      "fr": "Vers le Monde des Pokémon !",
+      "de": "Auf in die Welt der Pokémon!",
+      "it": "Nel mondo dei Pokémon",
+      "es": "Al mundo Pokémon"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_GLIDE",
+    "bcstm": "BGM_EVE_GLIDE.bcstm",
+    "number": 108,
+    "unused": false,
+    "titles": {
+      "ja": "ドッグファイト！",
+      "en": "Into the Fray!",
+      "fr": "Dans la mêlée !",
+      "de": "Luftkampf!",
+      "it": "Nella mischia!",
+      "es": "¡Al ataque!"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_STAFF_CREDIT_INTRO",
+    "bcstm": "BGM_EVE_STAFF_CREDIT_INTRO.bcstm",
+    "number": 109,
+    "unused": false,
+    "titles": {
+      "ja": "エンディング　イントロ",
+      "en": "The End (Intro)",
+      "fr": "Thème de fin - intro",
+      "de": "Endsequenz, Intro",
+      "it": "Finale (intro)",
+      "es": "Fin (intro)"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_END",
+    "bcstm": "BGM_EVE_END.bcstm",
+    "number": 110,
+    "unused": false,
+    "titles": {
+      "ja": "エピローグ",
+      "en": "Epilogue",
+      "fr": "Épilogue",
+      "de": "Epilog",
+      "it": "Epilogo",
+      "es": "Epílogo"
+    },
+    "title_kind": "game_text_confirmed"
+  },
+  {
+    "id": "BGM_EVE_THEME_DESPAIR",
+    "bcstm": "BGM_EVE_THEME_DESPAIR.bcstm",
+    "number": 111,
+    "unused": true,
+    "titles": {
+      "ja": "絶望のテーマ 2(未使用)",
+      "en": "Despair Theme (Unused)",
+      "fr": "Unused (inutilisé)",
+      "de": "Thema der Verzweiflung (ungenutzt)",
+      "it": "UNUSED (inutilizzato)",
+      "es": "Tema de la desesperanza (sin usar)"
+    },
+    "title_kind": "unused_internal_with_display_overrides"
+  }
+]
