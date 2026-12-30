@@ -1,4 +1,4 @@
-# Validation (V1.2; V1.1 decoder measurements retained)
+# Validation (V1.2.1; V1.1 decoder measurements retained)
 
 ## Performance
 
@@ -26,3 +26,7 @@ The initial V1.1 packaged GUI completed all 111 JP and 111 NA ALAC conversions w
 ## Reproduction and limits
 
 See BUILD_AND_REPRODUCE.md and the application source tests. Run tests/nonloop_edges_check.py with Python 3.15 and the listed dependencies, setting GTI_NONLOOP_ROMFS_ROOT to the authorized parent directory of the regional inputs, GTI_NONLOOP_QA to a new output directory, and PMD_GTI_AUDIO_BIN to the matching bundled FFmpeg runtime. Source game data, audio, keys and artwork are not supplied. No separate-PC or byte-identical toolchain rebuild has been verified. See THIRD_PARTY.md for dependencies and licenses; SHA256SUMS.txt covers the distribution archives. The included audit/validation_summary.json records the anonymous test results, not raw workstation logs.
+
+## Release year metadata regression
+
+Five representative regional conversions retained PCM and all preceding tags. FLAC contains DATE=2012 and YEAR=2012. WAV, MP3 and ALAC remain byte-identical to the preceding release.

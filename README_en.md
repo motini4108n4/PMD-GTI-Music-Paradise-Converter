@@ -1,6 +1,8 @@
-# PMD GTI-Music Paradise Converter V1.2
+# PMD GTI-Music Paradise Converter V1.2.1
 
-An unofficial local Windows GUI utility. Version 1.2.
+**V1.2.1:** Adds the standard FLAC DATE field (2012), retaining YEAR. Other formats and audio are unchanged.
+
+An unofficial local Windows GUI utility. Version 1.2.1.
 
 Extract the Windows ZIP and run PMD_GTI-Music_Paradise_Converter.exe. Select an authorized extracted RomFS or sound/stream directory. The package contains no game, game audio, keys or cover artwork.
 
@@ -31,6 +33,6 @@ V1.1 adds a shared native DSP-ADPCM decoder, with the previous Python decoder re
 The default genre is Soundtrack in every UI language. The Japanese and English composer presets use the game-wide music credits, Keisuke Ito,Yasuhiro Kawagoe ([noisycroak](https://www.noisycroak.co.jp/works/product/pokedan_maguna.html)). These do not identify each track's individual composer. A custom value or no composer tag may also be selected.
 
 
-[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.2 release](https://github.com/motini4108n4/PMD-GTI-Music-Paradise-Converter/releases/tag/v1.2)
+[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.2.1 release](https://github.com/motini4108n4/PMD-GTI-Music-Paradise-Converter/releases/tag/v1.2.1)
 
 

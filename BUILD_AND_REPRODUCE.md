@@ -1,4 +1,4 @@
-# Build and reproduction / 再現手順 (V1.2)
+# Build and reproduction / 再現手順 (V1.2.1)
 
 Windows x64, CPython 3.15.0 and PyInstaller 6.22.3 were used. Install the pinned dependencies in an isolated environment using requirements-build.txt. No game data is required to build.
 

@@ -372,7 +372,7 @@ class App:
 
     def __init__(self, root):
         self.root = root
-        root.title("PMD GTI-Music Paradise Converter V1.2")
+        root.title("PMD GTI-Music Paradise Converter V1.2.1")
         width = min(1180, max(970, root.winfo_screenwidth() - 60))
         height = min(1000, max(820, root.winfo_screenheight() - 80))
         root.geometry(f"{width}x{height}")
@@ -423,7 +423,7 @@ class App:
                     side="left", padx=(0, 8))
             except Exception:
                 self.header_icon = None
-        ttk.Label(header, text="PMD GTI-Music Paradise Converter V1.2",
+        ttk.Label(header, text="PMD GTI-Music Paradise Converter V1.2.1",
                   font=("Segoe UI", 17, "bold")).pack(side="left")
 
         self.folder_var = tk.StringVar(value=default_input_folder())

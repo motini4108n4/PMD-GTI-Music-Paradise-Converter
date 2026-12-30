@@ -17,7 +17,7 @@ def self_test(report):
             root = app.tk.Tk()
             root.withdraw()
             ui = app.App(root)
-            assert root.title() == "PMD GTI-Music Paradise Converter V1.2"
+            assert root.title() == "PMD GTI-Music Paradise Converter V1.2.1"
             if getattr(__import__("sys"), "frozen", False):
                 assert app.native_gti.NATIVE_AVAILABLE, app.native_gti.NATIVE_LOAD_ERROR
             assert not hasattr(ui, "game_box")

@@ -1,28 +1,28 @@
 {
-  "release": "v1.2",
-  "release_url": "https://github.com/motini4108n4/PMD-GTI-Music-Paradise-Converter/releases/tag/v1.2",
-  "source": "Git commit tagged v1.2",
-  "candidate_source_archive_sha256": "d1208ad4c6e35cd893998c7d158313c2776803c96bef23a7730fcc888d799ac3",
+  "release": "v1.2.1",
+  "release_url": "https://github.com/motini4108n4/PMD-GTI-Music-Paradise-Converter/releases/tag/v1.2.1",
+  "source": "Git commit tagged v1.2.1",
+  "candidate_source_archive_sha256": "4be04b81baedfd20fdd6d360ea67fd39d013cb4b656efd078d26b0fdce04c9f7",
   "assets": [
     {
-      "file": "PMD_GTI_V1.2_Windows_x64.zip",
-      "sha256": "62d3f92e770737ba221a084107225996dcedf7e0bc0ca8031642cb0540396d48",
-      "bytes": 22875140,
-      "url": "https://github.com/motini4108n4/PMD-GTI-Music-Paradise-Converter/releases/download/v1.2/PMD_GTI_V1.2_Windows_x64.zip",
+      "file": "PMD_GTI_V1.2.1_Windows_x64.zip",
+      "sha256": "71c8c457d9a371c5905784a02d82369ef2d1b6244dd8026e43a6bd7ad1108b5c",
+      "bytes": 23382007,
+      "url": "https://github.com/motini4108n4/PMD-GTI-Music-Paradise-Converter/releases/download/v1.2.1/PMD_GTI_V1.2.1_Windows_x64.zip",
       "role": "windows_runtime"
     },
     {
-      "file": "PMD_GTI_V1.2_Audio_Corresponding_Source.zip",
+      "file": "PMD_GTI_V1.2.1_Audio_Corresponding_Source.zip",
       "sha256": "76fe0ac87c231cbfb0f5c56d6c3d5530c1b752f8bfb7ab7b2d4a698be8d6daa2",
       "bytes": 44727141,
-      "url": "https://github.com/motini4108n4/PMD-GTI-Music-Paradise-Converter/releases/download/v1.2/PMD_GTI_V1.2_Audio_Corresponding_Source.zip",
+      "url": "https://github.com/motini4108n4/PMD-GTI-Music-Paradise-Converter/releases/download/v1.2.1/PMD_GTI_V1.2.1_Audio_Corresponding_Source.zip",
       "role": "corresponding_source"
     },
     {
-      "file": "PMD_GTI_V1.2_ThirdParty_Python_Source.zip",
+      "file": "PMD_GTI_V1.2.1_ThirdParty_Python_Source.zip",
       "sha256": "81b43495aaf931cc98c883ef48e81323f80fe306d472cfec64123e0fa0388f25",
       "bytes": 140847978,
-      "url": "https://github.com/motini4108n4/PMD-GTI-Music-Paradise-Converter/releases/download/v1.2/PMD_GTI_V1.2_ThirdParty_Python_Source.zip",
+      "url": "https://github.com/motini4108n4/PMD-GTI-Music-Paradise-Converter/releases/download/v1.2.1/PMD_GTI_V1.2.1_ThirdParty_Python_Source.zip",
       "role": "corresponding_source"
     }
   ]

@@ -1,5 +1,10 @@
 # Changelog
 
+## V1.2.1
+
+- Adds the standard FLAC DATE field while retaining YEAR. Audio and other format tags are unchanged.
+
+
 ## V1.2
 
 - Unified interface layout and song selection with the other converters.

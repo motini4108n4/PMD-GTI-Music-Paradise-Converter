@@ -1,6 +1,8 @@
-# PMD GTI-Music Paradise Converter V1.2
+# PMD GTI-Music Paradise Converter V1.2.1
 
-非公式のローカル再生・変換用 Windows GUI ツールです。更新版（v1.2）です。
+**V1.2.1:** FLACの標準DATEタグ（2012年）を追加し、従来のYEARは保持しました。他の形式や音声は変更していません。
+
+非公式のローカル再生・変換用 Windows GUI ツールです。更新版（v1.2.1）です。
 
 Windows ZIP を展開し、PMD_GTI-Music_Paradise_Converter.exe を起動してください。利用権限のある展開済み RomFS または sound/stream を選択します。ゲーム本体、音源、鍵、カバー画像は含みません。
 
@@ -32,4 +34,4 @@ v1.1では共通のネイティブDSP-ADPCMデコーダを採用し、従来のP
 ジャンルの初期値は、UI言語にかかわらずSoundtrackです。作曲者欄の日本語・英語プリセットは作品全体の音楽担当（[ノイジークローク](https://www.noisycroak.co.jp/works/product/pokedan_maguna.html)：いとうけいすけ,川越康弘／Keisuke Ito,Yasuhiro Kawagoe）を使用します。個々の曲の担当者を示すものではありません。任意の名前を入力するか、なしを選ぶこともできます。
 
 
-[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.2 release](https://github.com/motini4108n4/PMD-GTI-Music-Paradise-Converter/releases/tag/v1.2)
+[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.2.1 release](https://github.com/motini4108n4/PMD-GTI-Music-Paradise-Converter/releases/tag/v1.2.1)
