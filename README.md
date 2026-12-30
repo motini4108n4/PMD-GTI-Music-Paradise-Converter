@@ -6,7 +6,7 @@ V1.1: Shared native decoder; 111 ALAC tracks took 15.52 s instead of 127.00 s (f
 
 Current public release (v1.1). Read [日本語](README_ja.md) or [English](README_en.md).
 
-The Windows, application source, audio corresponding source and shared third-party Python source ZIPs are separate. See LICENSE_SCOPE.md, THIRD_PARTY.md, BUILD_AND_REPRODUCE.md and audit/.
+The Windows, application source, audio corresponding source and shared third-party Python source ZIPs are separate. See [LICENSE_SCOPE.md](LICENSE_SCOPE.md), [THIRD_PARTY.md](THIRD_PARTY.md), [BUILD_AND_REPRODUCE.md](BUILD_AND_REPRODUCE.md), and the [validation report](VALIDATION.md).
 
 ## ダウンロード / Download
 
