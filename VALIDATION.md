@@ -1,5 +1,7 @@
 # Validation / 検証記録
 
+## Original v1.0 validation scope / v1.0 の検証範囲
+
 ## Windows checks
 
 - Built the GUI-only onedir package with CPython 3.15.0 and PyInstaller 6.22.3. The completed GTI source had no explicit numeric release version.
@@ -11,7 +13,11 @@
 
 ## Evidence and limits
 
-See audit/startup.json, gui_conversion.json, target_and_protection.json, preparation.json and STATIC_AUDIT.json. FILE_HASHES.json inventories the application source and Windows tree. SHA256SUMS.txt covers the distribution ZIPs and top-level documents.
+The original validation record references audit/startup.json, gui_conversion.json, target_and_protection.json, preparation.json, STATIC_AUDIT.json, and FILE_HASHES.json. These paths are not standalone files in this repository. The current [SHA256SUMS.txt](SHA256SUMS.txt) lists the distribution ZIP checksums.
 
-The static scan checks known private path patterns and prohibited asset extensions through nested source archives. It does not establish legal clearance. No custom icon is included; the curated title-map compilation is credited separately. No full-library export, separate-PC test or byte-identical toolchain rebuild was performed.
+The static scan checks known private path patterns and prohibited asset extensions through nested source archives. It does not establish legal clearance. No custom icon is included; the curated title-map compilation is credited separately. No full-library export, separate-PC test or byte-identical toolchain rebuild was performed in the original v1.0 validation.
+
+## v1.1 benchmark / v1.1 の速度計測
+
+The v1.1 release notes report 111 ALAC tracks converted with four parallel jobs on the same PC: 127.00 seconds with the previous decoder and 15.52 seconds with the new native decoder (approximately 8.18×). This is a comparison under those test conditions, not a guaranteed speed on other systems.
 
